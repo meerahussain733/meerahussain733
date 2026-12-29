@@ -6,7 +6,7 @@
 
 🎓 Master's in Computer Science & Engineering — State University of New York at Buffalo
 📍 Buffalo, NY — Open to Relocate
-💼 Currently seeking full-time opportunities in Software Engineering
+💼 Currently seeking full-time opportunities in Software Engineering, AI and Machine Learning
 
 ---
 
