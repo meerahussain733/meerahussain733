@@ -18,7 +18,6 @@
 ### 📫 Connect with me
 
 [![Email](https://img.shields.io/badge/Email-mmeerahussain2002%40gmail.com-red?style=flat&logo=gmail)](mailto:mmeerahussain2002@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Meera%20Hussain-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/meera-hussain-m/)
 
 ---
 ### 🛠️ Languages & Tools
